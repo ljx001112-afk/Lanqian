@@ -1,2 +1,0 @@
-# Lanqian
-app for lanqian
